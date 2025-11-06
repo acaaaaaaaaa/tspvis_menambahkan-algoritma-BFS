@@ -13,12 +13,14 @@ import simulatedAnnealing from "./heuristic-construction/simulatedAnnealing.work
 import twoOptInversion from "./heuristic-improvement/twoOptInversion.worker";
 import twoOptReciprocalExchange from "./heuristic-improvement/twoOptReciprocalExchange.worker";
 
+import breadthFirstSearch from "./exhaustive/breadthFirstSearch.worker";
+
 export default {
   random,
   depthFirstSearch,
   branchAndBoundOnCost,
+  breadthFirstSearch,
   branchAndBoundOnCostAndCross,
-
   nearestNeighbor,
   arbitraryInsertion,
   furthestInsertion,
